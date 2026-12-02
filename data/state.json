@@ -4,15 +4,16 @@
       "signatures": [
         "2026.10_sisetukijun_sika.zip",
         "2026.11_sisetukijun_sika.zip",
+        "2026.12_sisetukijun_sika.zip",
         "2026.7_sisetukijun_sika.zip",
         "2026.8_sisetukijun_sika.zip",
         "2026.9_sisetukijun_sika.zip",
         "s2026.11_sisetukijun_sika.zip",
         "s2026.5_sisetukijun_sika.zip"
       ],
-      "latest_version": "2026.11",
-      "asof": "令和8年11月1日現在",
-      "checked": "2026/11/10 12:22"
+      "latest_version": "2026.12",
+      "asof": "令和8年12月1日現在",
+      "checked": "2026/12/03 01:40"
     },
     "kyushu": {
       "signatures": [
@@ -119,5 +120,5 @@
       "checked": "2026/11/13 10:44"
     }
   },
-  "last_checked": "2026/12/01 18:48"
+  "last_checked": "2026/12/03 01:39"
 }
