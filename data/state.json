@@ -100,11 +100,12 @@
         "https://kouseikyoku.mhlw.go.jp/shikoku/000495960.zip",
         "https://kouseikyoku.mhlw.go.jp/shikoku/000499506.zip",
         "https://kouseikyoku.mhlw.go.jp/shikoku/000502938.zip",
-        "https://kouseikyoku.mhlw.go.jp/shikoku/000506282.zip"
+        "https://kouseikyoku.mhlw.go.jp/shikoku/000506282.zip",
+        "https://kouseikyoku.mhlw.go.jp/shikoku/000509180.zip"
       ],
-      "latest_version": "2026.11",
-      "asof": "令和8年11月1日現在",
-      "checked": "2026/11/10 12:22"
+      "latest_version": "2026.12",
+      "asof": "令和8年12月1日現在",
+      "checked": "2026/12/07 11:23"
     },
     "tohoku": {
       "signatures": [
@@ -120,5 +121,5 @@
       "checked": "2026/11/13 10:44"
     }
   },
-  "last_checked": "2026/12/06 11:11"
+  "last_checked": "2026/12/07 11:23"
 }
