@@ -59,11 +59,12 @@
         "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/2608-06_01-03.zip",
         "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/2609-06_01-03.zip",
         "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/2610-06_01-03.zip",
-        "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/2611-06_01-03.zip"
+        "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/2611-06_01-03.zip",
+        "https://kouseikyoku.mhlw.go.jp/tokaihokuriku/2612-06_01-03.zip"
       ],
-      "latest_version": "2026.11",
-      "asof": "令和8年11月1日現在",
-      "checked": "2026/11/07 09:48"
+      "latest_version": "2026.12",
+      "asof": "令和8年12月1日現在",
+      "checked": "2026/12/08 16:01"
     },
     "kantoshinetsu": {
       "signatures": [
@@ -121,5 +122,5 @@
       "checked": "2026/11/13 10:44"
     }
   },
-  "last_checked": "2026/12/07 11:23"
+  "last_checked": "2026/12/08 16:01"
 }
