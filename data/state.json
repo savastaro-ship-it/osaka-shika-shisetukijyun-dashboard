@@ -33,11 +33,12 @@
         "https://kouseikyoku.mhlw.go.jp/kyushu/000496855.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000496856.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000496857.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000496858.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000496859.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000496860.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000496861.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000496862.zip",
         "https://kouseikyoku.mhlw.go.jp/kyushu/000500350.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000500351.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000500352.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000500353.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000500354.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000500355.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000500356.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000500357.zip",
         "https://kouseikyoku.mhlw.go.jp/kyushu/000503830.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000503831.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000503832.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000503833.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000503834.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000503835.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000503836.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000503837.zip",
-        "https://kouseikyoku.mhlw.go.jp/kyushu/000507045.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000507046.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000507047.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000507048.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000507049.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000507050.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000507051.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000507052.zip"
+        "https://kouseikyoku.mhlw.go.jp/kyushu/000507045.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000507046.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000507047.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000507048.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000507049.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000507050.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000507051.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000507052.zip",
+        "https://kouseikyoku.mhlw.go.jp/kyushu/000510239.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000510240.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000510241.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000510242.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000510243.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000510244.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000510245.zip|https://kouseikyoku.mhlw.go.jp/kyushu/000510246.zip"
       ],
-      "latest_version": "2026.11",
-      "asof": "令和8年11月1日現在",
-      "checked": "2026/11/12 11:12"
+      "latest_version": "2026.12",
+      "asof": "令和8年12月1日現在",
+      "checked": "2026/12/10 18:22"
     },
     "hokkaido": {
       "signatures": [
@@ -46,11 +47,12 @@
         "https://kouseikyoku.mhlw.go.jp/hokkaido/000495843.xlsx",
         "https://kouseikyoku.mhlw.go.jp/hokkaido/000499353.xlsx",
         "https://kouseikyoku.mhlw.go.jp/hokkaido/000502825.xlsx",
-        "https://kouseikyoku.mhlw.go.jp/hokkaido/000506081.xlsx"
+        "https://kouseikyoku.mhlw.go.jp/hokkaido/000506081.xlsx",
+        "https://kouseikyoku.mhlw.go.jp/hokkaido/000509079.xlsx"
       ],
-      "latest_version": "2026.11",
-      "asof": "令和8年11月1日現在",
-      "checked": "2026/11/10 12:21"
+      "latest_version": "2026.12",
+      "asof": "令和8年12月1日現在",
+      "checked": "2026/12/10 18:19"
     },
     "tokaihokuriku": {
       "signatures": [
@@ -88,11 +90,12 @@
         "https://kouseikyoku.mhlw.go.jp/chugokushikoku/000502057.zip",
         "https://kouseikyoku.mhlw.go.jp/chugokushikoku/000505201.zip",
         "https://kouseikyoku.mhlw.go.jp/chugokushikoku/000507423.zip",
-        "https://kouseikyoku.mhlw.go.jp/chugokushikoku/000508408.zip"
+        "https://kouseikyoku.mhlw.go.jp/chugokushikoku/000508408.zip",
+        "https://kouseikyoku.mhlw.go.jp/chugokushikoku/000510727.zip"
       ],
       "latest_version": "2026.11",
       "asof": "令和8年11月1日現在",
-      "checked": "2026/11/26 12:27"
+      "checked": "2026/12/10 18:20"
     },
     "shikoku": {
       "signatures": [
@@ -122,5 +125,5 @@
       "checked": "2026/11/13 10:44"
     }
   },
-  "last_checked": "2026/12/09 14:25"
+  "last_checked": "2026/12/10 18:19"
 }
